@@ -15,3 +15,28 @@ CanvasFlow is a real-time, collaborative whiteboard application that allows mult
 2. Ensure you have Docker and Docker Compose installed.
 3. Run `docker-compose up --build`
 4. Access the application at `http://localhost:5173`
+
+## 💻 Getting Started (Local Node.js)
+If you prefer not to use Docker, you can run the services manually using Node.js:
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/surajpal9440/CanvasFlow.git
+   cd CanvasFlow
+   ```
+
+2. **Start the Backend Server (WebSockets):**
+   ```bash
+   cd server
+   npm install
+   npm run dev
+   ```
+
+3. **Start the Frontend App (React + Vite):**
+   Open a new terminal window / tab, then:
+   ```bash
+   cd frontend
+   npm install
+   npm run dev
+   ```
+4. Access the application at `http://localhost:5173`
